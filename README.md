@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi 👋 I'm Muhammad Talha
 
-<!--
-**muhammadtalha-codes/muhammadtalha-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering Student from Pakistan.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Engineering Student
+- AI & Web Developer
+- Learning Java, JavaScript and Python
+- Passionate about AI-powered applications
+
+## Tech Stack
+
+C
+
+Java
+
+JavaScript
+
+HTML
+
+CSS
+
+Python
+
+Git
+
+Gemini API
+
+## Current Projects
+
+AI Assignment Generator
+
+Jarvis AI Assistant
+
+Portfolio Website
+
+Task Management Website
+
+Scientific Calculator
+
+## Certifications
+
+Claude 101
+
+AI Fluency
+
+Cisco NetAcad Cybersecurity
