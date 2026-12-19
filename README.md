@@ -23,21 +23,18 @@ CSS
 
 Python
 
-Git
-
-Gemini API
 
 ## Current Projects
-
-AI Assignment Generator
-
-Jarvis AI Assistant
 
 Portfolio Website
 
 Task Management Website
 
 Scientific Calculator
+
+LinguaAI(Translation app)
+
+NovaAI(App for students)
 
 ## Certifications
 
